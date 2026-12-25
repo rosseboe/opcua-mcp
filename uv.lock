@@ -55,7 +55,7 @@ wheels = [
 
 [[package]]
 name = "asyncua"
-version = "2.1.0"
+version = "3.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiosqlite" },
@@ -64,11 +64,10 @@ dependencies = [
     { name = "python-dateutil" },
     { name = "pytz" },
     { name = "sortedcontainers" },
-    { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c6/90/13c47fa62aa83f2ed98a931aa3a7bcc77a3e7163400eb9f2d9e1d3c9df07/asyncua-2.1.0.tar.gz", hash = "sha256:d741f5e21f189ac0a45b8dda13539c2d49d8d992b9b62d2758efe1bfd3d1454c", size = 795989, upload-time = "2026-10-06T17:15:58.34Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/42/2b/de9e418faf6724865b3bb18bc1e3691f10f68d0b84603e72d7748410c7cf/asyncua-3.0.0.tar.gz", hash = "sha256:3d4d85cf68d2a412c1bf434d7d5ae9e280a29fab44eb295591b509a2517d1cf0", size = 1006217, upload-time = "2026-12-21T19:52:31.98Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/de/8e/6077d337d31d784c0267fa685da5840867866c7ca0cb1cbfe31d46af2b5d/asyncua-2.1.0-py3-none-any.whl", hash = "sha256:81d0c66b93b2ffdf97f672572d1ac975cc0b86a62b4c4e67034485dc0a2a2994", size = 890612, upload-time = "2026-10-06T17:15:56.153Z" },
+    { url = "https://files.pythonhosted.org/packages/e6/68/018d1824814d63aca37b02027422460a243c4857617a274a617e484a7ff7/asyncua-3.0.0-py3-none-any.whl", hash = "sha256:ee755743ae153e12b79a9c890216127e8f9437537690db2aa0705040f765f516", size = 1058526, upload-time = "2026-12-21T19:52:30.081Z" },
 ]
 
 [[package]]
@@ -683,7 +682,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "asyncua", specifier = ">=2.1.0" },
+    { name = "asyncua", specifier = ">=3.0.0" },
     { name = "fastmcp", specifier = ">=4.2.6" },
 ]
 
